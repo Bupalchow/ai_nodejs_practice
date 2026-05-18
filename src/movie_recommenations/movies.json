@@ -1,0 +1,312 @@
+[
+  {
+    "id": 1,
+    "title": "Dune",
+    "year": 2021,
+    "genres": ["Sci-Fi", "Adventure", "Drama"],
+    "tags": [
+      "space",
+      "desert",
+      "chosen one",
+      "politics",
+      "epic",
+      "future",
+      "slow burn",
+      "cinematic",
+      "world building"
+    ],
+    "description": "A gifted young man travels to a dangerous desert planet where noble families fight for control of a powerful resource."
+  },
+  {
+    "id": 2,
+    "title": "Interstellar",
+    "year": 2014,
+    "genres": ["Sci-Fi", "Drama", "Adventure"],
+    "tags": [
+      "space",
+      "time dilation",
+      "emotional",
+      "future",
+      "survival",
+      "science",
+      "mind bending",
+      "epic"
+    ],
+    "description": "A group of astronauts travel through a wormhole in search of a new home for humanity."
+  },
+  {
+    "id": 3,
+    "title": "Blade Runner 2049",
+    "year": 2017,
+    "genres": ["Sci-Fi", "Thriller"],
+    "tags": [
+      "cyberpunk",
+      "future",
+      "ai",
+      "neo noir",
+      "slow burn",
+      "philosophical",
+      "dark",
+      "cinematic"
+    ],
+    "description": "A replicant hunter uncovers secrets that could change society and his understanding of humanity."
+  },
+  {
+    "id": 4,
+    "title": "The Dark Knight",
+    "year": 2008,
+    "genres": ["Action", "Crime", "Drama"],
+    "tags": [
+      "superhero",
+      "crime",
+      "dark",
+      "joker",
+      "psychological",
+      "intense",
+      "action"
+    ],
+    "description": "Batman faces the Joker, a chaotic criminal mastermind who pushes Gotham into madness."
+  },
+  {
+    "id": 5,
+    "title": "Inception",
+    "year": 2010,
+    "genres": ["Sci-Fi", "Action", "Thriller"],
+    "tags": [
+      "dreams",
+      "mind bending",
+      "heist",
+      "psychological",
+      "action",
+      "complex",
+      "sci-fi"
+    ],
+    "description": "A thief enters people's dreams to steal secrets and is given a mission to plant an idea instead."
+  },
+  {
+    "id": 6,
+    "title": "The Matrix",
+    "year": 1999,
+    "genres": ["Sci-Fi", "Action"],
+    "tags": [
+      "simulation",
+      "ai",
+      "cyberpunk",
+      "philosophical",
+      "future",
+      "action",
+      "rebellion"
+    ],
+    "description": "A hacker discovers that reality is a simulation controlled by machines."
+  },
+  {
+    "id": 7,
+    "title": "Arrival",
+    "year": 2016,
+    "genres": ["Sci-Fi", "Drama"],
+    "tags": [
+      "aliens",
+      "language",
+      "emotional",
+      "slow burn",
+      "intelligent",
+      "mystery"
+    ],
+    "description": "A linguist attempts to communicate with mysterious alien visitors that arrive on Earth."
+  },
+  {
+    "id": 8,
+    "title": "Mad Max: Fury Road",
+    "year": 2015,
+    "genres": ["Action", "Adventure"],
+    "tags": [
+      "post apocalyptic",
+      "desert",
+      "cars",
+      "high energy",
+      "survival",
+      "action"
+    ],
+    "description": "In a brutal wasteland, a drifter joins rebels escaping a tyrannical warlord."
+  },
+  {
+    "id": 9,
+    "title": "The Lord of the Rings: The Fellowship of the Ring",
+    "year": 2001,
+    "genres": ["Fantasy", "Adventure"],
+    "tags": [
+      "fantasy",
+      "epic",
+      "quest",
+      "friendship",
+      "magic",
+      "world building"
+    ],
+    "description": "A young hobbit begins a dangerous journey to destroy a powerful ring."
+  },
+  {
+    "id": 10,
+    "title": "Avatar",
+    "year": 2009,
+    "genres": ["Sci-Fi", "Adventure"],
+    "tags": [
+      "aliens",
+      "nature",
+      "future",
+      "epic",
+      "visuals",
+      "action",
+      "world building"
+    ],
+    "description": "A marine enters the alien world of Pandora and becomes involved in a conflict between humans and natives."
+  },
+  {
+    "id": 11,
+    "title": "Ex Machina",
+    "year": 2014,
+    "genres": ["Sci-Fi", "Thriller"],
+    "tags": [
+      "ai",
+      "psychological",
+      "minimal",
+      "future",
+      "mind games",
+      "intelligent"
+    ],
+    "description": "A programmer tests the consciousness of an advanced humanoid AI."
+  },
+  {
+    "id": 12,
+    "title": "John Wick",
+    "year": 2014,
+    "genres": ["Action", "Thriller"],
+    "tags": [
+      "assassin",
+      "revenge",
+      "stylish",
+      "gun fights",
+      "fast paced",
+      "action"
+    ],
+    "description": "A retired hitman returns to the criminal underworld after a personal tragedy."
+  },
+  {
+    "id": 13,
+    "title": "Parasite",
+    "year": 2019,
+    "genres": ["Thriller", "Drama"],
+    "tags": [
+      "social commentary",
+      "dark comedy",
+      "crime",
+      "psychological",
+      "twists",
+      "family"
+    ],
+    "description": "A poor family slowly infiltrates the lives of a wealthy household."
+  },
+  {
+    "id": 14,
+    "title": "Everything Everywhere All at Once",
+    "year": 2022,
+    "genres": ["Sci-Fi", "Comedy", "Drama"],
+    "tags": [
+      "multiverse",
+      "chaotic",
+      "emotional",
+      "family",
+      "action",
+      "mind bending"
+    ],
+    "description": "A woman discovers she can connect with alternate versions of herself across universes."
+  },
+  {
+    "id": 15,
+    "title": "Gladiator",
+    "year": 2000,
+    "genres": ["Action", "Drama"],
+    "tags": [
+      "revenge",
+      "historical",
+      "war",
+      "epic",
+      "rome",
+      "emotional"
+    ],
+    "description": "A betrayed Roman general fights as a gladiator to take revenge against a corrupt emperor."
+  },
+  {
+    "id": 16,
+    "title": "Whiplash",
+    "year": 2014,
+    "genres": ["Drama", "Music"],
+    "tags": [
+      "music",
+      "intense",
+      "psychological",
+      "ambition",
+      "mentor",
+      "competition"
+    ],
+    "description": "A young drummer faces extreme pressure from a demanding music instructor."
+  },
+  {
+    "id": 17,
+    "title": "The Shawshank Redemption",
+    "year": 1994,
+    "genres": ["Drama"],
+    "tags": [
+      "prison",
+      "hope",
+      "friendship",
+      "emotional",
+      "inspirational"
+    ],
+    "description": "A banker wrongly imprisoned forms a deep friendship while planning for freedom."
+  },
+  {
+    "id": 18,
+    "title": "Spider-Man: Into the Spider-Verse",
+    "year": 2018,
+    "genres": ["Animation", "Action", "Adventure"],
+    "tags": [
+      "multiverse",
+      "superhero",
+      "stylized",
+      "fun",
+      "coming of age",
+      "action"
+    ],
+    "description": "Miles Morales becomes Spider-Man and teams up with heroes from different dimensions."
+  },
+  {
+    "id": 19,
+    "title": "Her",
+    "year": 2013,
+    "genres": ["Sci-Fi", "Romance", "Drama"],
+    "tags": [
+      "ai",
+      "romance",
+      "emotional",
+      "future",
+      "loneliness",
+      "philosophical"
+    ],
+    "description": "A lonely writer develops a deep emotional relationship with an AI operating system."
+  },
+  {
+    "id": 20,
+    "title": "Tenet",
+    "year": 2020,
+    "genres": ["Sci-Fi", "Action", "Thriller"],
+    "tags": [
+      "time manipulation",
+      "spy",
+      "mind bending",
+      "action",
+      "complex",
+      "future"
+    ],
+    "description": "A secret agent manipulates time inversion to prevent global catastrophe."
+  }
+]
