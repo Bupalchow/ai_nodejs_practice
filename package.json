@@ -4,7 +4,7 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "dev":"node --env-file=.env src/movie_recommenations/ai.js"
+    "dev":"node --env-file=.env src/movie_recommenations/pinecone.js"
   },
   "keywords": [],
   "author": "",
@@ -12,6 +12,7 @@
   "type": "module",
   "description": "",
   "dependencies": {
-    "@google/genai": "^2.3.0"
+    "@google/genai": "^2.3.0",
+    "@pinecone-database/pinecone": "^6.1.2"
   }
 }
